@@ -1,0 +1,6 @@
+{
+  "name": "SAFE CEMENT — Concead Technologies Private Limited",
+  "description": "Official corporate platform for SAFE CEMENT by Concead Technologies Private Limited, featuring OPC 43 Grade, OPC 53 Grade, PPC, SAFE PLUS Cement, distributor registration, and quotation management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
